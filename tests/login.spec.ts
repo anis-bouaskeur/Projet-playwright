@@ -13,6 +13,7 @@ test("login valide", async ({page})=>{
     await expect(page).toHaveURL("https://www.saucedemo.com/inventory.html")
     //prendre une capture d'écran 
     await page.screenshot({path:"login valide.png",fullPage: true})
+    //ae
 })
 
 test("login invalide", async ({page})=>{
